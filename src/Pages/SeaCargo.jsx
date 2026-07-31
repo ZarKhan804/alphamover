@@ -47,7 +47,7 @@ function SeaCargo() {
         Get Free Quote
       </button>
 
-      <button className="border-2 border-white hover:bg-white hover:text-[#0B1F3A] text-white duration-300 px-8 py-4 rounded-lg font-semibold">
+      <button className="border-2 bg-white text-black border-white hover:bg-white hover:text-[#0B1F3A]  duration-300 px-8 py-4 rounded-lg font-semibold">
         Learn More
       </button>
 

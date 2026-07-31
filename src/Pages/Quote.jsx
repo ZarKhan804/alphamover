@@ -11,40 +11,37 @@ function Quote() {
 
       {/* Quote Hero Section */}
 
-      <section className="relative h-[65vh] flex items-center justify-center bg-gradient-to-r from-[#0B1F3A] via-[#163A63] to-[#0B1F3A] overflow-hidden">
-        <div className="absolute inset-0 bg-black/40"></div>
+     {/* Quote Hero Section */}
 
-        <div className="relative z-10 max-w-5xl mx-auto text-center px-6">
-          <span className="uppercase tracking-[5px] text-orange-400 font-semibold">
-            Get Your Free Quote
-          </span>
+<section
+  className="relative h-[65vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+  style={{
+    backgroundImage:
+      "url('https://thumbs.dreamstime.com/b/logistics-import-export-background-transport-industry-container-cargo-freight-ship-sunset-sky-137520342.jpg')",
+  }}
+>
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-[#0B1F3A]/75"></div>
 
-          <h1 className="text-5xl lg:text-7xl font-extrabold text-white mt-6">
-            Request A Moving Quote
-          </h1>
+  <div className="relative z-10 max-w-5xl mx-auto text-center px-6">
+    <span className="uppercase tracking-[5px] text-orange-400 font-semibold">
+      Get Your Free Quote
+    </span>
 
-          <p className="text-gray-300 text-lg leading-8 mt-8 max-w-3xl mx-auto">
-            Tell us about your moving requirements and our professional team
-            will provide you with a customized quotation.
-          </p>
-        </div>
-      </section>
+    <h1 className="text-5xl lg:text-7xl font-extrabold text-white mt-6">
+      Request A Moving Quote
+    </h1>
 
-      
-
-    
-     
+    <p className="text-gray-200 text-lg leading-8 mt-8 max-w-3xl mx-auto">
+      Tell us about your moving requirements and our professional team
+      will provide you with a customized quotation.
+    </p>
+  </div>
+</section>
 
       {/* Moving Details Section */}
 
       <section className="py-20 bg-white">
-
-
-
-
-
-      
-
         {/* Quote Summary Section */}
 
         <section className="py-20 bg-white">
@@ -255,9 +252,12 @@ function Quote() {
               </p>
 
               <div className="flex flex-col sm:flex-row justify-center gap-5 mt-10">
-                <button className="bg-white text-[#0B1F3A] px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 duration-300">
+                <a
+                  href="tel:+923361700018"
+                  className="bg-white text-[#0B1F3A] px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 duration-300 text-center"
+                >
                   Call Now
-                </button>
+                </a>
 
                 <button className="bg-[#0B1F3A] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-black duration-300">
                   Get Free Quote

@@ -214,7 +214,7 @@ const Footer = () => {
               {/* Phone */}
 
               <a
-                href="tel:+923001234567"
+                href="tel:+923361700018"
                 className="flex items-start gap-4 text-gray-300 hover:text-orange-500 duration-300"
               >
                 <FaPhoneAlt className="text-orange-500 mt-1" />
@@ -224,7 +224,7 @@ const Footer = () => {
                     Phone
                   </h4>
 
-                  <p>+92 300 1234567</p>
+                  <p>+92 3361700018</p>
                 </div>
 
               </a>

@@ -45,7 +45,7 @@ function VehicleTransportation() {
               Get Quote
             </button>
 
-            <button className="border border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-black duration-300">
+            <button className="border bg-white text-black border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-black duration-300">
               Our Fleet
             </button>
 

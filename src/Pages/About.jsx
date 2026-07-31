@@ -22,26 +22,20 @@ function About() {
 
         {/* Content */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
-         
-           
+          <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white mt-6 leading-tight">
+            Alpha Packers
+            <span className="text-orange-400"> Logistics Services</span>
+          </h1>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white mt-6 leading-tight">
-              Alpha Packers
-              <span className="text-orange-400"> Logistics Services</span>
-            </h1>
+          <div className="flex flex-col sm:flex-row justify-center gap-5 mt-10">
+            <button className="bg-orange-500 hover:bg-orange-600 duration-300 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl">
+              Get A Free Quote
+            </button>
 
-           
-
-            <div className="flex flex-col sm:flex-row justify-center gap-5 mt-10">
-              <button className="bg-orange-500 hover:bg-orange-600 duration-300 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl">
-                Get A Free Quote
-              </button>
-
-              <button className="border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-[#06182F] duration-300">
-                Explore Services
-              </button>
-            </div>
-       
+            <button className="border-2 bg-white text-black border-white  px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-[#06182F] duration-300">
+              Explore Services
+            </button>
+          </div>
         </div>
       </section>
       {/* Company Introduction */}
@@ -122,72 +116,190 @@ function About() {
             </p>
           </div>
 
-         <div className="grid lg:grid-cols-2 gap-10 mt-20">
+          <div className="grid lg:grid-cols-2 gap-10 mt-20">
+            {/* Mission */}
 
-  {/* Mission */}
+            <div className="group relative overflow-hidden rounded-3xl bg-white border border-gray-200 p-10 shadow-xl hover:shadow-2xl hover:-translate-y-4 duration-500">
+              <div className="absolute left-0 top-0 h-full w-0 bg-gradient-to-b from-orange-500 to-[#0B1F3A] group-hover:w-2 duration-500"></div>
 
-  <div className="group relative overflow-hidden rounded-3xl bg-white border border-gray-200 p-10 shadow-xl hover:shadow-2xl hover:-translate-y-4 duration-500">
+              <div className="absolute -top-20 -right-20 w-52 h-52 rounded-full bg-orange-400/10 blur-3xl opacity-0 group-hover:opacity-100 duration-500"></div>
 
-    <div className="absolute left-0 top-0 h-full w-0 bg-gradient-to-b from-orange-500 to-[#0B1F3A] group-hover:w-2 duration-500"></div>
+              <div className="relative z-10">
+                <div className="w-20 h-20 rounded-2xl bg-orange-500 text-white flex items-center justify-center text-5xl shadow-xl group-hover:bg-[#0B1F3A] group-hover:rotate-12 group-hover:scale-110 duration-500">
+                  🚚
+                </div>
 
-    <div className="absolute -top-20 -right-20 w-52 h-52 rounded-full bg-orange-400/10 blur-3xl opacity-0 group-hover:opacity-100 duration-500"></div>
+                <h3 className="text-3xl font-bold text-[#0B1F3A] mt-8 group-hover:text-orange-500 duration-300">
+                  Our Mission
+                </h3>
 
-    <div className="relative z-10">
+                <p className="text-gray-600 leading-8 mt-6 group-hover:text-gray-700 duration-300">
+                  Our mission is to deliver world-class packing and moving
+                  solutions that provide safety, reliability and complete
+                  customer satisfaction. Every relocation is handled with
+                  professionalism and modern logistics.
+                </p>
 
-      <div className="w-20 h-20 rounded-2xl bg-orange-500 text-white flex items-center justify-center text-5xl shadow-xl group-hover:bg-[#0B1F3A] group-hover:rotate-12 group-hover:scale-110 duration-500">
-        🚚
-      </div>
+                <div className="mt-8 h-1 w-12 rounded-full bg-orange-500 group-hover:w-28 duration-500"></div>
+              </div>
+            </div>
 
-      <h3 className="text-3xl font-bold text-[#0B1F3A] mt-8 group-hover:text-orange-500 duration-300">
-        Our Mission
-      </h3>
+            {/* Vision */}
 
-      <p className="text-gray-600 leading-8 mt-6 group-hover:text-gray-700 duration-300">
-        Our mission is to deliver world-class packing and moving
-        solutions that provide safety, reliability and complete customer
-        satisfaction. Every relocation is handled with professionalism
-        and modern logistics.
-      </p>
+            <div className="group relative overflow-hidden rounded-3xl bg-white border border-gray-200 p-10 shadow-xl hover:shadow-2xl hover:-translate-y-4 duration-500">
+              <div className="absolute left-0 top-0 h-full w-0 bg-gradient-to-b from-[#0B1F3A] to-orange-500 group-hover:w-2 duration-500"></div>
 
-      <div className="mt-8 h-1 w-12 rounded-full bg-orange-500 group-hover:w-28 duration-500"></div>
+              <div className="absolute -bottom-20 -left-20 w-52 h-52 rounded-full bg-blue-500/10 blur-3xl opacity-0 group-hover:opacity-100 duration-500"></div>
 
-    </div>
+              <div className="relative z-10">
+                <div className="w-20 h-20 rounded-2xl bg-[#0B1F3A] text-white flex items-center justify-center text-5xl shadow-xl group-hover:bg-orange-500 group-hover:rotate-12 group-hover:scale-110 duration-500">
+                  🌍
+                </div>
 
-  </div>
+                <h3 className="text-3xl font-bold text-[#0B1F3A] mt-8 group-hover:text-orange-500 duration-300">
+                  Our Vision
+                </h3>
 
-  {/* Vision */}
+                <p className="text-gray-600 leading-8 mt-6 group-hover:text-gray-700 duration-300">
+                  Our vision is to become one of the most trusted logistics and
+                  relocation companies by providing innovative, secure and
+                  customer-focused moving solutions across Pakistan and
+                  internationally.
+                </p>
 
-  <div className="group relative overflow-hidden rounded-3xl bg-white border border-gray-200 p-10 shadow-xl hover:shadow-2xl hover:-translate-y-4 duration-500">
-
-    <div className="absolute left-0 top-0 h-full w-0 bg-gradient-to-b from-[#0B1F3A] to-orange-500 group-hover:w-2 duration-500"></div>
-
-    <div className="absolute -bottom-20 -left-20 w-52 h-52 rounded-full bg-blue-500/10 blur-3xl opacity-0 group-hover:opacity-100 duration-500"></div>
-
-    <div className="relative z-10">
-
-      <div className="w-20 h-20 rounded-2xl bg-[#0B1F3A] text-white flex items-center justify-center text-5xl shadow-xl group-hover:bg-orange-500 group-hover:rotate-12 group-hover:scale-110 duration-500">
-        🌍
-      </div>
-
-      <h3 className="text-3xl font-bold text-[#0B1F3A] mt-8 group-hover:text-orange-500 duration-300">
-        Our Vision
-      </h3>
-
-      <p className="text-gray-600 leading-8 mt-6 group-hover:text-gray-700 duration-300">
-        Our vision is to become one of the most trusted logistics and
-        relocation companies by providing innovative, secure and
-        customer-focused moving solutions across Pakistan and
-        internationally.
-      </p>
-
-      <div className="mt-8 h-1 w-12 rounded-full bg-[#0B1F3A] group-hover:w-28 group-hover:bg-orange-500 duration-500"></div>
-
-    </div>
-
-  </div>
-
-</div>
+                <div className="mt-8 h-1 w-12 rounded-full bg-[#0B1F3A] group-hover:w-28 group-hover:bg-orange-500 duration-500"></div>
+              </div>
+            </div>
+          </div>
         </div>
+
+
+
+{/* ================== SEO ARTICLE 02 ================== */}
+
+<section className="py-16 md:py-20">
+  <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div className="text-center mb-12">
+      <span className="uppercase tracking-[3px] text-orange-500 font-semibold text-sm">
+        AlphaPackers.pk
+      </span>
+
+      <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-black mt-4 leading-tight">
+        Complete Relocation and Logistics Solutions Across Pakistan
+      </h2>
+
+      <p className="text-black mt-5 max-w-3xl mx-auto leading-8 text-sm sm:text-base">
+        Reliable packing, transportation, office relocation, furniture moving,
+        cargo handling and logistics services designed to make every move safe,
+        efficient and stress-free.
+      </p>
+    </div>
+
+    <div className="max-w-4xl mx-auto space-y-7 text-gray-200 leading-8 text-justify text-sm sm:text-base">
+
+      <h3 className="text-2xl font-bold text-orange-500">
+        Your Trusted Moving Partner
+      </h3>
+
+      <p className="text-black">
+        Relocating to a new home or office is an important milestone, but it can
+        also become challenging without the right moving company. At
+        <strong> AlphaPackers.pk </strong>, we are committed to providing
+        professional relocation and logistics solutions that help individuals,
+        families and businesses move with confidence. Our experienced team
+        understands that every customer has unique requirements, so we carefully
+        plan each project to deliver reliable, organized and affordable moving
+        services throughout Pakistan.
+      </p>
+
+      <p className="text-black">
+        We believe that successful relocation starts with proper preparation.
+        Before moving day, our specialists evaluate your requirements, identify
+        fragile items and recommend suitable packing methods. By using durable
+        cartons, bubble wrapping, protective covers and secure loading
+        techniques, we minimize the risk of damage during transportation. Our
+        attention to detail allows customers to enjoy a smooth relocation
+        experience without unnecessary stress.
+      </p>
+
+      <h3 className="text-2xl font-bold text-orange-500">
+        Modern Packing and Secure Transportation
+      </h3>
+
+      <p className="text-black">
+        Packing is one of the most important stages of any relocation project.
+        Poor packaging can lead to damaged furniture, broken electronics or
+        misplaced belongings. AlphaPackers.pk uses professional packing
+        materials that provide excellent protection for household goods, office
+        equipment and valuable items. Every package is carefully labeled and
+        organized to make unloading and unpacking easier at the destination.
+      </p>
+
+      <p className="text-black">
+        Our transportation fleet is designed to support both small and large
+        moving projects. Whether you are shifting a single apartment or an
+        entire corporate office, our vehicles are selected according to the
+        volume of goods being transported. Professional drivers follow safe
+        transportation practices to ensure timely delivery while maintaining the
+        highest standards of security throughout the journey.
+      </p>
+
+      <h3 className="text-2xl font-bold text-orange-500">
+        Office Relocation and Commercial Moving
+      </h3>
+
+      <p className="text-black">
+        Businesses require efficient relocation because unnecessary delays can
+        affect productivity and customer service. Our office relocation services
+        include packing workstations, computers, confidential files, office
+        furniture and business equipment with great care. We coordinate every
+        stage of the relocation process to reduce downtime and help businesses
+        resume operations as quickly as possible. Our organized approach allows
+        companies to relocate without disrupting their daily workflow.
+      </p>
+
+      <h3 className="text-2xl font-bold text-orange-500">
+        Serving Customers Across Pakistan
+      </h3>
+
+      <p className="text-black">
+        AlphaPackers.pk proudly serves customers in major cities and surrounding
+        regions across Pakistan. Whether your relocation is local or
+        long-distance, our trained professionals are prepared to deliver the
+        same level of quality, safety and customer care. We continuously improve
+        our services by adopting modern logistics solutions and maintaining
+        professional standards that customers can trust. Our mission is to make
+        every move simple, secure and cost-effective while building lasting
+        relationships through dependable service.
+      </p>
+
+      <p className="text-black">
+        Choosing the right moving company is one of the most important decisions
+        during relocation. With experienced movers, high-quality packing
+        materials, dependable transportation and customer-focused service,
+        AlphaPackers.pk has become a reliable choice for house shifting, office
+        relocation, furniture moving, cargo transportation and logistics
+        support. If you are planning your next move, our team is ready to
+        provide professional assistance from the first consultation to the final
+        delivery, ensuring your belongings arrive safely and your relocation is
+        completed with confidence.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+{/* ================== SEO ARTICLE 02 END ================== */}
+
+
+
+
+
+
+
+
       </section>
 
       {/* Why Choose Alpha Packers */}

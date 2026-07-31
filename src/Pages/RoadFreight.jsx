@@ -37,7 +37,7 @@ function RoadFreight() {
         Reliable Logistics
       </span>
 
-      <h1 className="mt-6 text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight">
+      <h1 className="mt-6  text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight">
         Road Freight
         <br />
         <span className="text-orange-400">
@@ -57,7 +57,7 @@ function RoadFreight() {
           Get Free Quote
         </button>
 
-        <button className="border-2 text-white border-white hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-xl font-semibold">
+        <button className="border-2 bg-white text-black text-white border-white hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-xl font-semibold">
           Explore Services
         </button>
 

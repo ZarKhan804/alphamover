@@ -45,7 +45,7 @@ function AirCargo() {
         Get Free Quote
       </button>
 
-      <button className="border-2 border-white text-white hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-lg font-semibold">
+      <button className="border-2 bg-white text-black border-white text-white hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-lg font-semibold">
         Learn More
       </button>
     </div>

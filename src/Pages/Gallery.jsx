@@ -72,11 +72,12 @@ function Gallery() {
 
 
 
-      <button className="border border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-[#0B1F3A] duration-300">
-
-        Contact Us
-
-      </button>
+      <a
+  href="tel:+923361700018"
+  className="border border-white px-8 py-4 rounded-full font-semibold hover:bg-white bg-white text-black hover:text-[#0B1F3A] duration-300 inline-block"
+>
+  Contact Us
+</a>
 
 
     </div>

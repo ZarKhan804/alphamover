@@ -58,7 +58,7 @@ const CTA = () => {
 
               <a
                 href="tel:+923001234567"
-                className="border border-white hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-xl text-white font-semibold flex items-center gap-3"
+                className="border border-white bg-white text-black hover:bg-white hover:text-[#0B1F3A] duration-300 px-8 py-4 rounded-xl  font-semibold flex items-center gap-3"
               >
                 <FaPhoneAlt />
                 Call Now
