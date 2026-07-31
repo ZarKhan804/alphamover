@@ -1,8 +1,8 @@
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import CTA from "../components/CTA";
-import WhatsAppButton from "../components/WhatsAppButton";
-import ScrollToTop from "../components/ScrollToTop";
+import Navbar from "../Components/Navbar";
+import Footer from "../Components/Footer";
+import CTA from "../Components/CTA";
+import WhatsAppButton from "../Components/WhatsAppButton";
+import ScrollToTop from "../Components/ScrollToTop";
 
 function Tracking() {
   return (
