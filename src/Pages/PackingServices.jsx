@@ -11,7 +11,7 @@ return(
 
 {/* Hero */}
 <section className="relative h-[75vh] bg-cover bg-center flex items-center"
-style={{backgroundImage:"url('https://images.unsplash.com/photo-1586864387789-628af9feed72?w=1600')"}}>
+style={{backgroundImage:"url('https://5.imimg.com/data5/DI/IA/MY-57118516/packing-service.png')"}}>
 <div className="absolute inset-0 bg-black/60"></div>
 
 <div className="relative z-10 max-w-5xl mx-auto text-center px-6 text-white">
@@ -41,7 +41,7 @@ Get Free Quote
 <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
 
 <img
-src="https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?w=900"
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYrhitjyPb--bKKjbPsZMvwG_wad1xt3GiXsQDot8VF4Kf6jVPIJJVIAc&s=10"
 alt="packing"
 className="rounded-3xl shadow-2xl hover:scale-105 duration-500"
 />

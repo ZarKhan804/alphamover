@@ -1,6 +1,9 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+
 import { FaBars, FaTimes, FaChevronDown, FaPhoneAlt } from "react-icons/fa";
+
+import MoverLogo from "../assets/mover.jpeg";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -9,41 +12,47 @@ const Navbar = () => {
 
   const [internationalOpen, setInternationalOpen] = useState(false);
 
-  
+  const [networkOpen, setNetworkOpen] = useState(false);
 
   const toggleServices = () => {
     setServicesOpen(!servicesOpen);
     setInternationalOpen(false);
+    setNetworkOpen(false);
   };
 
   const toggleInternational = () => {
     setInternationalOpen(!internationalOpen);
     setServicesOpen(false);
+    setNetworkOpen(false);
+  };
+
+  const toggleNetwork = () => {
+    setNetworkOpen(!networkOpen);
+    setServicesOpen(false);
+    setInternationalOpen(false);
   };
 
   const closeMenu = () => {
     setMenuOpen(false);
     setServicesOpen(false);
     setInternationalOpen(false);
+    setNetworkOpen(false);
   };
-
-
-
-
 
   return (
     <>
-      {/* ===================== TOP BAR ===================== */}
+      {/* ================= TOP BAR ================= */}
 
       <div className="bg-[#0B1F3A] text-white">
         <div className="max-w-7xl mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center gap-2 text-xs md:text-sm">
-          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-5 text-center">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-5">
             <a
               href="tel:+923361700018"
-              className="block hover:text-orange-500 duration-300"
+              className="hover:text-orange-500 duration-300"
             >
               <h4 className="font-semibold">+92 336 1700018</h4>
             </a>
+
             <p>✉️ info@alphapackers.pk</p>
           </div>
 
@@ -53,25 +62,19 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* ===================== NAVBAR ===================== */}
+      {/* ================= NAVBAR ================= */}
 
-      <header className="sticky h-[100px] top-0 z-50 bg-white shadow-md">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
-          {/* LOGO */}
+      <header className="sticky top-0 z-50 bg-white shadow-md">
+        <div className="max-w-7xl mx-auto px-4 h-[100px] flex items-center  justify-between gap-4">
+          {/* ================= LOGO ================= */}
 
-          <Link to="/" className="flex items-center gap-3">
-            <div
-              className="w-16 h-16 rounded-full overflow-hidden border-2 border-orange-500 shadow-lg flex items-center justify-center bg-cover bg-center"
-              style={{
-                backgroundImage:
-                  "url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500')",
-              }}
-            >
-              <span className="text-[8px] leading-tight text-center font-extrabold text-white bg-black/50 px-1 py-0.5 rounded">
-                Alpha
-                <br />
-                Packers
-              </span>
+          <Link to="/" className="flex items-center gap-3 shrink-0">
+            <div className="w-24 h-12 sm:w-28 sm:h-14 md:w-32 md:h-16 bg-white rounded-lg border border-orange-500 shadow-md flex items-center justify-center p-1">
+              <img
+                src={MoverLogo}
+                alt="Alpha Packers Logo"
+                className="max-w-full max-h-full object-contain"
+              />
             </div>
 
             <div>
@@ -83,21 +86,27 @@ const Navbar = () => {
             </div>
           </Link>
 
-          {/* DESKTOP MENU */}
+          {/* ================= DESKTOP MENU ================= */}
 
-          <nav className="hidden lg:flex items-center gap-8 font-medium">
-            <Link to="/" className="hover:text-orange-500 duration-300">
+          <nav className="hidden lg:flex items-center gap-5 font-medium flex-1 justify-center">
+            <Link
+              to="/"
+              className="hover:text-orange-500 duration-300 whitespace-nowrap"
+            >
               Home
             </Link>
 
-            <Link to="/about" className="hover:text-orange-500 duration-300">
+            <Link
+              to="/about"
+              className="hover:text-orange-500 duration-300 whitespace-nowrap"
+            >
               About
             </Link>
 
-            {/* SERVICES */}
+            {/* ================= SERVICES ================= */}
 
             <div className="relative group">
-              <button className="flex items-center gap-2 hover:text-orange-500 duration-300">
+              <button className="flex items-center gap-2 hover:text-orange-500 duration-300 whitespace-nowrap">
                 Services
                 <FaChevronDown className="text-xs" />
               </button>
@@ -140,10 +149,10 @@ const Navbar = () => {
               </div>
             </div>
 
-            {/* INTERNATIONAL */}
+            {/* ================= INTERNATIONAL ================= */}
 
             <div className="relative group">
-              <button className="flex items-center gap-2 hover:text-orange-500 duration-300">
+              <button className="flex items-center gap-2 hover:text-orange-500 duration-300 whitespace-nowrap">
                 International
                 <FaChevronDown className="text-xs" />
               </button>
@@ -179,24 +188,104 @@ const Navbar = () => {
               </div>
             </div>
 
-            <Link to="/gallery" className="hover:text-orange-500 duration-300">
+            {/* ================= OUR NETWORK ================= */}
+
+            <div className="relative group">
+              <button className="flex items-center gap-2 hover:text-orange-500 duration-300 whitespace-nowrap">
+                Our Network
+                <FaChevronDown className="text-xs" />
+              </button>
+
+              <div className="absolute left-0 top-10 w-72 bg-white rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible duration-300 overflow-hidden z-50">
+                <Link
+                  to="/lahore-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Lahore
+                </Link>
+
+                <Link
+                  to="/rawalpindi-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Rawalpindi
+                </Link>
+
+                <Link
+                  to="/islamabad-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Islamabad
+                </Link>
+
+                <Link
+                  to="/faisalabad-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Faisalabad
+                </Link>
+
+                <Link
+                  to="/multan-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Multan
+                </Link>
+
+                <Link
+                  to="/peshawar-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Peshawar
+                </Link>
+
+                <Link
+                  to="/quetta-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Quetta
+                </Link>
+
+                <Link
+                  to="/gujranwala-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Gujranwala
+                </Link>
+
+                <Link
+                  to="/bahawalpur-packers-movers"
+                  className="block px-5 py-3 hover:bg-orange-50"
+                >
+                  Movers in Bahawalpur
+                </Link>
+              </div>
+            </div>
+
+            <Link
+              to="/gallery"
+              className="hover:text-orange-500 duration-300 whitespace-nowrap"
+            >
               Gallery
             </Link>
 
-            <Link to="/contact" className="hover:text-orange-500 duration-300">
+            <Link
+              to="/contact"
+              className="hover:text-orange-500 duration-300 whitespace-nowrap"
+            >
               Contact
             </Link>
           </nav>
 
-          {/* RIGHT SIDE */}
+          {/* ================= RIGHT SIDE ================= */}
 
-          <div className="hidden lg:flex items-center gap-5">
+          <div className="hidden lg:flex items-center gap-5 shrink-0">
             <div className="flex items-center gap-2">
               <FaPhoneAlt className="text-orange-500" />
 
               <a
                 href="tel:+923361700018"
-                className="block hover:text-orange-500 duration-300"
+                className="hover:text-orange-500 duration-300"
               >
                 <p className="text-xs text-gray-500">Call Anytime</p>
 
@@ -212,7 +301,7 @@ const Navbar = () => {
             </Link>
           </div>
 
-          {/* MOBILE BUTTON */}
+          {/* ================= MOBILE BUTTON ================= */}
 
           <button
             onClick={() => setMenuOpen(!menuOpen)}
@@ -221,6 +310,7 @@ const Navbar = () => {
             {menuOpen ? <FaTimes /> : <FaBars />}
           </button>
         </div>
+
         {/* ================= MOBILE MENU ================= */}
 
         {menuOpen && (
@@ -241,14 +331,14 @@ const Navbar = () => {
               About
             </Link>
 
-            {/* SERVICES */}
+            {/* ================= MOBILE SERVICES ================= */}
 
             <div className="border-b">
               <button
                 onClick={toggleServices}
-                className="w-full px-6 py-4 flex items-center justify-between hover:bg-orange-50"
+                className="w-full px-6 py-4 flex justify-between items-center hover:bg-orange-50"
               >
-                <span className="font-medium">Services</span>
+                <span>Services</span>
 
                 <FaChevronDown
                   className={`duration-300 ${servicesOpen ? "rotate-180" : ""}`}
@@ -300,17 +390,19 @@ const Navbar = () => {
               )}
             </div>
 
-            {/* INTERNATIONAL */}
+            {/* ================= MOBILE INTERNATIONAL ================= */}
 
             <div className="border-b">
               <button
                 onClick={toggleInternational}
-                className="w-full px-6 py-4 flex items-center justify-between hover:bg-orange-50"
+                className="w-full px-6 py-4 flex justify-between items-center hover:bg-orange-50"
               >
-                <span className="font-medium">International</span>
+                <span>International</span>
 
                 <FaChevronDown
-                  className={`duration-300 ${internationalOpen ? "rotate-180" : ""}`}
+                  className={`duration-300 ${
+                    internationalOpen ? "rotate-180" : ""
+                  }`}
                 />
               </button>
 
@@ -347,6 +439,46 @@ const Navbar = () => {
                   >
                     Road Freight
                   </Link>
+                </div>
+              )}
+            </div>
+
+            {/* ================= MOBILE NETWORK ================= */}
+
+            <div className="border-b">
+              <button
+                onClick={toggleNetwork}
+                className="w-full px-6 py-4 flex justify-between items-center hover:bg-orange-50"
+              >
+                <span>Our Network</span>
+
+                <FaChevronDown
+                  className={`duration-300 ${networkOpen ? "rotate-180" : ""}`}
+                />
+              </button>
+
+              {networkOpen && (
+                <div className="bg-gray-50">
+                  {[
+                    ["lahore-packers-movers", "Movers in Lahore"],
+                    ["rawalpindi-packers-movers", "Movers in Rawalpindi"],
+                    ["islamabad-packers-movers", "Movers in Islamabad"],
+                    ["faisalabad-packers-movers", "Movers in Faisalabad"],
+                    ["multan-packers-movers", "Movers in Multan"],
+                    ["peshawar-packers-movers", "Movers in Peshawar"],
+                    ["quetta-packers-movers", "Movers in Quetta"],
+                    ["gujranwala-packers-movers", "Movers in Gujranwala"],
+                    ["bahawalpur-packers-movers", "Movers in Bahawalpur"],
+                  ].map((item, index) => (
+                    <Link
+                      key={index}
+                      to={`/${item[0]}`}
+                      onClick={closeMenu}
+                      className="block px-10 py-3 border-t hover:bg-orange-100"
+                    >
+                      {item[1]}
+                    </Link>
+                  ))}
                 </div>
               )}
             </div>

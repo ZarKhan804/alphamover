@@ -43,7 +43,7 @@ function OfficeRelocation() {
               Get Free Quote
             </button>
 
-            <button className="border bg-white text-black border-white text-white px-7 py-3 md:px-8 md:py-4 rounded-xl font-bold hover:bg-white hover:text-[#0B1F3A] duration-300">
+            <button className="border bg-white text-black border-white  px-7 py-3 md:px-8 md:py-4 rounded-xl font-bold hover:bg-white hover:text-[#0B1F3A] duration-300">
               Contact Us
             </button>
 

@@ -31,15 +31,15 @@ const ContactForm = () => {
 
 emailjs
   .send(
-    "service_cfugckb",
-    "template_yevmlic", // یا template_83srfgq
+    "service_yx5kvr4",
+   "template_z3th0n8", // یا template_83srfgq
     {
       from_name: formData.name,
       from_email: formData.email,
       phone: formData.phone,
       message: formData.message,
     },
-    "U7750F8QwD9VNazRp"
+   "o51quF5mpQW-ucABt"
   )
       .then((result) => {
         console.log(result.text);

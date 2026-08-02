@@ -404,9 +404,12 @@ function About() {
             {/* Content */}
 
             <div>
+              <p className="text-orange-400 mt-2">Founder & CEO</p>
+               <p className="text-orange-400 font-medium">Yasir Mehboob</p>
               <span className="uppercase tracking-[4px] text-orange-500 font-semibold">
                 CEO Message
               </span>
+              
 
               <h2 className="text-4xl lg:text-5xl font-bold text-white mt-5">
                 A Message From Our Founder
