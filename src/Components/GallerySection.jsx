@@ -34,7 +34,7 @@ const galleryImages = [
   {
     id: 6,
     image:
-      "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAldQUBJcL5O8jJLWrTnGKqhIK3SiXiTukv52y0TU0KGuv8RCa6gv7bTM&s=10",
     title: "International Shipping",
   },
 ];

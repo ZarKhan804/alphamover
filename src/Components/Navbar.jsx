@@ -53,7 +53,12 @@ const Navbar = () => {
               <h4 className="font-semibold">+92 336 1700018</h4>
             </a>
 
-            <p>✉️ info@alphapackers.pk</p>
+            <a
+              href="mailto:alphapackermover@gmail.com"
+              className="flex items-start gap-4 text-gray-300 hover:text-orange-500 duration-300"
+            >
+              <p>alphapackermover@gmail.com</p>
+            </a>
           </div>
 
           <p className="text-center">

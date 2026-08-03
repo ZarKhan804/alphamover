@@ -76,10 +76,10 @@ const sendEmail = (e) => {
             "url('https://thumbs.dreamstime.com/b/contact-us-headline-brown-paper-tear-drop-41301146.jpg')",
         }}
       >
-        {/* Dark Overlay */}
+       
         <div className="absolute inset-0 bg-[#0B1F3A]/80"></div>
 
-        {/* Blur Effects */}
+       
         <div className="absolute top-10 left-5 md:top-20 md:left-20 w-28 h-28 md:w-40 md:h-40 bg-orange-500/20 rounded-full blur-3xl animate-pulse"></div>
 
         <div className="absolute bottom-5 right-5 md:bottom-10 md:right-20 w-32 h-32 md:w-52 md:h-52 bg-blue-500/20 rounded-full blur-3xl animate-pulse"></div>

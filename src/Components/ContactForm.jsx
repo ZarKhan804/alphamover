@@ -127,7 +127,7 @@ Message: ${error.message}
 
             <div>
               <h4 className="font-bold text-xl">Email Address</h4>
-              <p className="text-gray-300 mt-2">info@alphapackers.com</p>
+              <p className="text-gray-300 mt-2">alphapackermover@gmail.com</p>
             </div>
           </div>
 

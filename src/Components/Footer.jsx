@@ -232,7 +232,7 @@ const Footer = () => {
               {/* Email */}
 
               <a
-                href="mailto:info@alphapackers.com"
+                href="mailto:alphapackermover@gmail.com"
                 className="flex items-start gap-4 text-gray-300 hover:text-orange-500 duration-300"
               >
                 <FaEnvelope className="text-orange-500 mt-1" />
@@ -242,7 +242,7 @@ const Footer = () => {
                     Email
                   </h4>
 
-                  <p>info@alphapackers.com</p>
+                  <p>alphapackermover@gmail.com</p>
                 </div>
 
               </a>
