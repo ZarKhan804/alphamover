@@ -568,78 +568,7 @@ function About() {
         </div>
       </section>
 
-      {/* Our Team */}
-
-      <section className="py-24 bg-gray-100">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <span className="uppercase tracking-[4px] text-orange-500 font-semibold">
-              Our Team
-            </span>
-
-            <h2 className="text-4xl lg:text-5xl font-bold text-[#0B1F3A] mt-4">
-              Meet Our Professional Team
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
-              <img
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600"
-                alt="Team"
-                className="w-full h-80 object-cover"
-              />
-              <div className="p-6 text-center">
-                <h3 className="text-2xl font-bold text-[#0B1F3A]">
-                  Ahmed Khan
-                </h3>
-                <p className="text-orange-500 mt-2">Chief Executive Officer</p>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
-              <img
-                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
-                alt="Team"
-                className="w-full h-80 object-cover"
-              />
-              <div className="p-6 text-center">
-                <h3 className="text-2xl font-bold text-[#0B1F3A]">
-                  Ali Hassan
-                </h3>
-                <p className="text-orange-500 mt-2">Operations Manager</p>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
-              <img
-                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600"
-                alt="Team"
-                className="w-full h-80 object-cover"
-              />
-              <div className="p-6 text-center">
-                <h3 className="text-2xl font-bold text-[#0B1F3A]">Sarah Ali</h3>
-                <p className="text-orange-500 mt-2">Customer Relations</p>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl overflow-hidden shadow-xl">
-              <img
-                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600"
-                alt="Team"
-                className="w-full h-80 object-cover"
-              />
-              <div className="p-6 text-center">
-                <h3 className="text-2xl font-bold text-[#0B1F3A]">
-                  Usman Tariq
-                </h3>
-                <p className="text-orange-500 mt-2">Logistics Supervisor</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
+      
       {/* Awards & Certifications */}
 
       <section className="py-24 bg-white">
